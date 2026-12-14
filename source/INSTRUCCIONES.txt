@@ -1,0 +1,16 @@
+NYX / NOCTURNE — MOTION
+
+Para publicar en GitHub: subir README.md y los dos GIF dentro de assets/,
+respetando los nombres y rutas. No es necesario ejecutar Python ni instalar nada.
+Los PNG son versiones estáticas opcionales.
+
+Para regenerar las animaciones localmente (opcional):
+  python -m pip install -r source/requirements.txt
+  python source/generate.py
+Requiere Cairo y la fuente DejaVu Sans Mono. En Windows puede ser necesario
+instalar Cairo y ajustar FONT_PATH en el script a la ubicación de la fuente.
+
+N = número de fotogramas; DT = duración de cada fotograma en milisegundos.
+blink() define los parpadeos; banner_frame() las estrellas y partículas;
+terrain_frame() la transformación del paisaje. El SVG original conserva
+la ilustración ASCII y sirve de base para el banner.
